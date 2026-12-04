@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https://agrimbaram.github.io/WebSite-Design//</loc>
+    <loc>https://github.io</loc>
   </url>
   <url>
-    <loc>https://agrimbaram.github.io/WebSite-Design/about.html</loc>
+    <loc>https://github.ioabout.html</loc>
   </url>
   <url>
-    <loc>https://agrimbaram.github.io/WebSite-Design/rooms.html</loc>
+    <loc>https://github.iorooms.html</loc>
   </url>
   <url>
-    <loc>https://agrimbaram.github.io/WebSite-Design/facilities.html</loc>
+    <loc>https://github.iofacilities.html</loc>
   </url>
   <url>
-    <loc>https://agrimbaram.github.io/WebSite-Design/gallery.htmlt</loc>
+    <loc>https://github.iogallery.html</loc>
   </url>
   <url>
-    <loc>https://agrimbaram.github.io/WebSite-Design/pricing.html</loc>
+    <loc>https://github.iopricing.html</loc>
   </url>
 </urlset>
